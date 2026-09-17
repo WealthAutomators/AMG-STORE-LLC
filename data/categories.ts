@@ -6,7 +6,7 @@ export const categories: Category[] = [
     slug: "electronics",
     name: "Electronics",
     image: "/categories/electronics.jpg",
-    description: "Smart gadgets, audio gear, and everyday tech essentials.",
+    description: "Cameras, keyboards, and practical desk accessories.",
     productCount: 3,
   },
   {
@@ -14,7 +14,7 @@ export const categories: Category[] = [
     slug: "home-kitchen",
     name: "Home & Kitchen",
     image: "/categories/home-kitchen.jpg",
-    description: "Appliances and tools to make home life easier.",
+    description: "Dutch ovens, coffee gear, and boards for daily meals.",
     productCount: 3,
   },
   {
@@ -22,7 +22,7 @@ export const categories: Category[] = [
     slug: "bathroom",
     name: "Bathroom",
     image: "/categories/bathroom.jpg",
-    description: "Towels, organizers, and bathroom essentials.",
+    description: "Soap dispensers and cotton towels for a working bath.",
     productCount: 2,
   },
   {
@@ -30,7 +30,7 @@ export const categories: Category[] = [
     slug: "educational-toys",
     name: "Educational Toys",
     image: "/categories/educational-toys.jpg",
-    description: "Learning tools that make education fun.",
+    description: "Maps, tablets, and tools that make learning tangible.",
     productCount: 2,
   },
   {
@@ -38,7 +38,7 @@ export const categories: Category[] = [
     slug: "pet-supplies",
     name: "Pet Supplies",
     image: "/categories/pet-supplies.jpg",
-    description: "Comfort and care products for your pets.",
+    description: "Bowls and airtight canisters for dogs and cats.",
     productCount: 2,
   },
   {
@@ -46,15 +46,15 @@ export const categories: Category[] = [
     slug: "beauty",
     name: "Beauty",
     image: "/categories/beauty.jpg",
-    description: "Skincare, hair care, and personal care favorites.",
+    description: "Everyday makeup sets and rinse-out hair care.",
     productCount: 2,
   },
   {
     id: "7",
     slug: "sports-outdoors",
-    name: "Sports",
+    name: "Sports & Outdoors",
     image: "/categories/sports-outdoors.jpg",
-    description: "Gear for fitness, yoga, and outdoor activities.",
+    description: "Gear for the studio, trail, and weekend hike.",
     productCount: 2,
   },
   {
@@ -62,7 +62,7 @@ export const categories: Category[] = [
     slug: "office-supplies",
     name: "Office",
     image: "/categories/office-supplies.jpg",
-    description: "Desk accessories and workspace essentials.",
+    description: "Desk lamps and notebooks for a calmer workspace.",
     productCount: 2,
   },
   {
@@ -70,7 +70,7 @@ export const categories: Category[] = [
     slug: "fashion-accessories",
     name: "Fashion",
     image: "/categories/fashion-accessories.jpg",
-    description: "Accessories to complete your everyday look.",
+    description: "Wallets, market totes, and everyday carry.",
     productCount: 2,
   },
   {
@@ -78,7 +78,7 @@ export const categories: Category[] = [
     slug: "baby-products",
     name: "Baby",
     image: "/categories/baby-products.jpg",
-    description: "Safe, thoughtful products for little ones.",
+    description: "Knit blankets and sherpa throws for the nursery.",
     productCount: 2,
   },
   {
@@ -86,7 +86,7 @@ export const categories: Category[] = [
     slug: "toys-games",
     name: "Toys & Games",
     image: "/categories/toys-games.jpg",
-    description: "Fun for kids and families of all ages.",
+    description: "Building bricks and tabletop chess for slow evenings.",
     productCount: 2,
   },
   {
@@ -94,7 +94,7 @@ export const categories: Category[] = [
     slug: "health-wellness",
     name: "Health & Wellness",
     image: "/categories/health-wellness.jpg",
-    description: "Products to support your wellness routine.",
+    description: "Insulated bottles and everyday body care.",
     productCount: 2,
   },
 ];

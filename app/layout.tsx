@@ -1,14 +1,20 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Newsreader, Outfit } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/navbar/site-header";
 import { Footer } from "@/components/footer/footer";
 import { Providers } from "@/components/providers/Providers";
 import { company } from "@/data/company";
 
-const inter = Inter({
-  variable: "--font-inter",
+const outfit = Outfit({
+  variable: "--font-outfit",
   subsets: ["latin"],
+});
+
+const newsreader = Newsreader({
+  variable: "--font-newsreader",
+  subsets: ["latin"],
+  style: ["normal", "italic"],
 });
 
 export const metadata: Metadata = {
@@ -17,6 +23,39 @@ export const metadata: Metadata = {
     template: `%s | ${company.name}`,
   },
   description: company.description,
+  applicationName: company.name,
+  openGraph: {
+    title: `${company.name} — ${company.tagline}`,
+    description: company.description,
+    type: "website",
+    locale: "en_US",
+    siteName: company.name,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${company.name} — ${company.tagline}`,
+    description: company.description,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: company.name,
+  email: company.email,
+  description: company.description,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: company.address.street,
+    addressLocality: company.address.city,
+    addressRegion: company.address.state,
+    postalCode: company.address.zip,
+    addressCountry: "US",
+  },
 };
 
 export default function RootLayout({
@@ -25,8 +64,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col bg-white">
+    <html lang="en" className={`${outfit.variable} ${newsreader.variable} h-full antialiased`}>
+      <body className="flex min-h-full flex-col bg-background">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <Providers>
           <SiteHeader />
           <main className="flex-1">{children}</main>

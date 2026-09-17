@@ -25,32 +25,32 @@ function loadEnvLocal() {
 
 /** Tailored search terms for better product-relevant results */
 const SEARCH_QUERIES = {
-  "wireless-earbuds": "wireless earbuds product",
-  "bluetooth-speaker": "portable bluetooth speaker",
-  "smart-power-strip": "smart power strip surge protector",
+  "instant-film-camera": "polaroid instant film camera",
+  "usb-c-docking-station": "usb hub laptop docking station",
+  "walnut-tablet-stand": "wooden tablet stand ipad",
   "electric-kettle": "electric glass kettle",
-  "air-fryer": "digital air fryer kitchen",
-  "coffee-grinder": "burr coffee grinder",
-  "bath-towel-set": "luxury bath towel set",
-  "shower-caddy-organizer": "shower caddy organizer",
-  "kids-learning-tablet": "kids learning tablet",
-  "stem-robot-kit": "STEM robot building kit toy",
+  "cast-iron-skillet": "cast iron skillet pan",
+  "acacia-cutting-board": "wooden cutting board kitchen",
+  "ceramic-soap-dispenser": "ceramic soap dispenser bathroom",
+  "pebble-bath-mat": "stone bath mat bathroom floor",
+  "desktop-world-globe": "desktop world globe",
+  "kids-microscope-kit": "microscope science kids",
   "dog-bed": "orthopedic dog bed",
-  "pet-food-storage": "pet food storage container",
-  "vitamin-c-serum-set": "vitamin c skincare serum",
-  "hair-care-bundle": "shampoo conditioner hair care",
+  "ceramic-pet-bowls": "ceramic dog bowls elevated",
+  "vanity-makeup-organizer": "acrylic makeup organizer vanity",
+  "shea-body-butter-jar": "body butter cream jar",
   "yoga-mat": "yoga mat fitness",
-  "resistance-bands-set": "resistance bands exercise",
+  "hiking-daypack": "hiking backpack daypack",
   "standing-desk-lamp": "LED desk lamp office",
-  "ergonomic-mouse-pad": "ergonomic mouse pad wrist rest",
-  "leather-wallet": "leather wallet mens",
-  "sunglasses-classic": "polarized sunglasses",
-  "baby-monitor": "video baby monitor",
-  "soft-plush-blanket": "soft baby blanket plush",
-  "building-blocks-set": "building blocks toys children",
-  "board-game-family": "family board game",
-  "foam-roller": "foam roller fitness",
-  "essential-oil-diffuser": "essential oil diffuser",
+  "walnut-desk-organizer": "wooden desk organizer tray",
+  "leather-wallet": "leather bifold wallet",
+  "canvas-tote-bag": "canvas tote bag",
+  "silicone-feeding-set": "silicone baby feeding set",
+  "muslin-swaddle-set": "muslin baby swaddle blanket",
+  "landscape-jigsaw-puzzle": "jigsaw puzzle pieces",
+  "wooden-chess-set": "wooden chess set board",
+  "glass-infuser-bottle": "glass water bottle",
+  "linen-sleep-mask": "sleep mask eyes",
 };
 
 function parseProducts() {
@@ -101,7 +101,7 @@ async function searchPhotos(accessKey, query, perPage = 2) {
 
 async function downloadImage(url) {
   const res = await fetch(url, {
-    headers: { "User-Agent": "AAMPartnersLLC/1.0 (product-images)" },
+    headers: { "User-Agent": "AMGStoreLLC/1.0 (product-images)" },
     redirect: "follow",
   });
   if (!res.ok) throw new Error(`Download HTTP ${res.status}`);

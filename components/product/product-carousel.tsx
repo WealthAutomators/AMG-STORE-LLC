@@ -17,7 +17,7 @@ export function ProductCarousel({ title, items, viewMoreLink }: ProductCarouselP
   if (items.length === 0) return null;
 
   return (
-    <section className="py-12 md:py-16">
+    <section className="py-16 md:py-20">
       <Container>
         <SectionHeading title={title} viewMoreLink={viewMoreLink} />
         <Carousel slidesToShow={4} className="px-8">

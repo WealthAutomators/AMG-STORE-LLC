@@ -49,34 +49,38 @@ const REVIEW_TITLES_3 = [
 ];
 
 const BODIES_5 = [
-  "Ordered this along with a few other items and everything arrived well-packaged. Quality is exactly what you'd expect from a premium marketplace. Already planning my next order.",
-  "I've compared prices across several sites and this was the best deal. Product works flawlessly and shipping was faster than expected. Very impressed with AAM Partners.",
-  "Bought this as a gift and the recipient loved it. Packaging was neat, product feels premium, and it works exactly as described. Will definitely shop here again.",
-  "This has become a daily essential in our household. Build quality is solid, setup was easy, and it performs better than products I've paid twice as much for elsewhere.",
-  "Wasn't sure about ordering online but this exceeded all expectations. Arrived in two days, works perfectly out of the box, and customer support answered my pre-purchase questions quickly.",
-  "Third time ordering from AAM Partners and they never disappoint. Consistent quality, fair prices, and reliable shipping every single time. Highly recommend.",
-  "The product photos don't do it justice — it's even better in person. Sturdy construction, thoughtful design details, and great value for what you get.",
-  "Perfect for what I needed. Easy to use, well-made, and the price point is very competitive. My whole family has been using it daily since it arrived.",
-  "I read a lot of reviews before buying and I'm glad I went with this one. Does everything it promises and then some. Five stars without hesitation.",
-  "Fast delivery, great packaging, and a product that actually lives up to the description. It's rare to find all three — AAM Partners nailed it.",
-  "Replaced an older version of a similar product and this is a massive upgrade. Better materials, better performance, and it looks great too.",
-  "Ordered during a sale and still would have been happy at full price. Quality is top-notch and it integrated seamlessly into my daily routine.",
+  "Ordered the {product} along with a couple of other catalog pieces. Everything arrived well-packaged and matched the listing photos. Already planning another order.",
+  "Compared prices before buying the {product}. It works as described and shipping was faster than expected. Impressed with AMG STORE LLC.",
+  "Bought the {product} as a gift and the recipient actually used it the same week. Packaging was neat and the piece feels solid.",
+  "The {product} has become a daily item in our house. Materials feel honest for the price, and setup took minutes.",
+  "Wasn't sure about ordering the {product} online, but it matched the photos and arrived in two days. Email support answered a sizing question before I bought.",
+  "Third time ordering from AMG STORE LLC. The {product} is consistent with the last two orders — fair price, no surprises.",
+  "The {product} looks better in person than in the photos. Thoughtful details, no cheap plastic smell, and it fits the space we measured.",
+  "Exactly what I needed from the {product}. Easy to live with and the price is competitive. We have used it daily since it arrived.",
+  "Read the spec sheet twice before buying the {product}. It does what the listing promises. Five stars.",
+  "Fast delivery, sturdy packaging, and the {product} matches the description. AMG STORE LLC got the basics right.",
+  "Replaced a worn-out version with this {product}. Better finish and it has held up through a month of regular use.",
+  "Caught the {product} on sale and would still be fine at full price. It dropped into our routine without a learning curve.",
 ];
 
 const BODIES_4 = [
-  "Really happy with this purchase overall. Product quality is great and it works as expected. Took an extra day to ship but arrived in good condition.",
-  "Good product for the price. Does what it's supposed to do well. Only minor complaint is the instruction manual could be clearer, but setup was still manageable.",
-  "Solid quality and fast delivery. Gave 4 stars instead of 5 because it's slightly smaller than I imagined from the photos, but functionally it's excellent.",
-  "Very pleased with the purchase. Works great and looks good. One small cosmetic imperfection on arrival but nothing that affects performance.",
-  "Good value and reliable performance. Would recommend to others. Shipping was a bit slower than the estimate but the product itself is worth the wait.",
-  "Nice product that meets expectations. Quality materials and decent packaging. Lost one star because I wish there were more color options available.",
+  "Happy with the {product} overall. Quality is good and it works as expected. Took an extra day to ship but arrived undamaged.",
+  "Good value on the {product}. Does the job. The insert card could be clearer, but we figured it out.",
+  "Solid piece and fast delivery. Four stars because the {product} is a touch smaller than I pictured, but it functions well.",
+  "Pleased with the {product}. Looks right and works. One small scuff on arrival that does not affect use.",
+  "Reliable so far. Would recommend the {product}. Shipping ran a day past the estimate.",
+  "Meets expectations. Decent materials and packaging. Wish the {product} came in one more color.",
 ];
 
 const BODIES_3 = [
-  "It's fine for the price. Does the job but nothing particularly stood out. Shipping was quick which was a plus. Might look at alternatives next time.",
-  "Average product — works but I expected a bit more given the reviews. Might improve with more use. Customer service was helpful when I had questions.",
-  "Decent enough. Not bad quality but not amazing either. It serves its purpose. Would consider buying again if the price drops.",
+  "Fine for the price. The {product} does the job but did not stand out. Shipping was quick.",
+  "Average. The {product} works, but I expected a bit more given the reviews. Support answered a question promptly.",
+  "Decent enough. The {product} serves its purpose. I would consider it again if it went on sale.",
 ];
+
+function fillProduct(template: string, productName: string): string {
+  return template.replaceAll("{product}", productName);
+}
 
 function hashString(str: string): number {
   let hash = 0;
@@ -99,9 +103,14 @@ function pick<T>(arr: T[], rand: () => number): T {
 }
 
 function formatDate(daysAgo: number): string {
-  const date = new Date();
-  date.setDate(date.getDate() - daysAgo);
-  return date.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+  const date = new Date(Date.UTC(2026, 8, 16));
+  date.setUTCDate(date.getUTCDate() - daysAgo);
+  return date.toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+    timeZone: "UTC",
+  });
 }
 
 export function generateReviewsForProduct(productId: string, productName: string): ProductReview[] {
@@ -133,17 +142,13 @@ export function generateReviewsForProduct(productId: string, productName: string
 
     if (rating >= 5) {
       title = pick(REVIEW_TITLES_5, rand);
-      body = pick(BODIES_5, rand);
+      body = fillProduct(pick(BODIES_5, rand), productName);
     } else if (rating >= 4) {
       title = pick(REVIEW_TITLES_4, rand);
-      body = pick(BODIES_4, rand);
+      body = fillProduct(pick(BODIES_4, rand), productName);
     } else {
       title = pick(REVIEW_TITLES_3, rand);
-      body = pick(BODIES_3, rand);
-    }
-
-    if (i === 0) {
-      body = `${body.split(".")[0]}. The ${productName.toLowerCase()} specifically has been great — ${body.split(".").slice(1).join(".").trim()}`;
+      body = fillProduct(pick(BODIES_3, rand), productName);
     }
 
     const daysAgo = Math.floor(rand() * 365) + 1;

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="40" viewBox="0 0 248 40" fill="none">
+  <rect y="4" width="32" height="32" fill="#F6F3EE"/>
+  <text
+    x="16"
+    y="25"
+    text-anchor="middle"
+    fill="#1F3D34"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="15"
+    font-weight="600"
+    letter-spacing="0.5"
+  >A</text>
+  <text
+    x="44"
+    y="18"
+    fill="#F6F3EE"
+    font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    font-size="15"
+    font-weight="600"
+    letter-spacing="2.4"
+  >AMG STORE</text>
+  <text
+    x="44"
+    y="32"
+    fill="#DDD6CC"
+    font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    font-size="9"
+    font-weight="500"
+    letter-spacing="4.2"
+  >LLC</text>
+</svg>

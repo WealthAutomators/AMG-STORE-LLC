@@ -1,5 +1,5 @@
 /**
- * Downloads unique Unsplash images for AAM Partners LLC marketplace.
+ * Downloads unique Unsplash images for AMG STORE LLC.
  * Hero, categories, banners, products (×2), and review photos.
  */
 import fs from "fs";
@@ -226,48 +226,48 @@ const CATEGORY_SLUG_POOL = {
   "health-wellness": POOLS.health,
 };
 
-/** Explicit primary image per product slug for visual relevance */
-const PRODUCT_PRIMARY = {
-  "wireless-earbuds": "photo-1590658268037-6bf12165a509",
-  "bluetooth-speaker": "photo-1608043152269-423dbba4e7e1",
-  "smart-power-strip": "photo-1625728744080-077785a06511",
-  "electric-kettle": "photo-1585515320310-259814833e95",
-  "air-fryer": "photo-1585515680365-986b5a5d267a",
-  "coffee-grinder": "photo-1517668808822-9ebb02f2a0e6",
-  "bath-towel-set": "photo-1584622650111-993a426fbf0a",
-  "shower-caddy-organizer": "photo-1616486338812-3dadae4b4ace",
-  "kids-learning-tablet": "photo-1503454535920-2a2bab2645a2",
-  "stem-robot-kit": "photo-1558068710-1c8e0857584f",
-  "dog-bed": "photo-1583511655852-d21ac8a622af",
-  "pet-food-storage": "photo-1601758228041-f3b2795255f1",
-  "vitamin-c-serum-set": "photo-1620916566561-42b1d7f8d5b3",
-  "hair-care-bundle": "photo-1522335780783-8b0812a2bb33",
-  "yoga-mat": "photo-1592432670736-3299669ea351",
-  "resistance-bands-set": "photo-1571019614242-c5c5dee9f50b",
-  "standing-desk-lamp": "photo-1507003211169-0a1dd7228f2d",
-  "ergonomic-mouse-pad": "photo-1497366216548-37526070297c",
-  "leather-wallet": "photo-1527864550417-8fd665563061",
-  "sunglasses-classic": "photo-1572635196237-14bfbfe68983",
-  "baby-monitor": "photo-1555252337-59f4fe5e5c77",
-  "soft-plush-blanket": "photo-1519689680058-324335c77eba",
-  "building-blocks-set": "photo-1587654780291-39c9404d746b",
-  "board-game-family": "photo-1611892440509-7a25aafad115",
-  "foam-roller": "photo-1601925265168-242426a8c117",
-  "essential-oil-diffuser": "photo-1608571428392-a4c1a89f9949",
+/** Explicit primary and secondary images per product slug for visual relevance */
+const PRODUCT_IMAGES = {
+  "instant-film-camera": ["photo-1526170375885-4d8ecf77b99f", "photo-1495707902641-75cac588d2e9"],
+  "usb-c-docking-station": ["photo-1593640408182-31c70c8268f5", "photo-1517336714731-489689fd1ca8"],
+  "walnut-tablet-stand": ["photo-1544244015-0df4b3ffc6b0", "photo-1585790050230-5dd28404ccb9"],
+  "electric-kettle": ["photo-1585515320310-259814833e95", "photo-1594213428872-c23266f7e325"],
+  "cast-iron-skillet": ["photo-1466637574441-749b8f19452f", "photo-1574781330855-d0db8cc6a79c"],
+  "acacia-cutting-board": ["photo-1607301405390-d831c242f59b", "photo-1590794056226-79ef3a8147e1"],
+  "ceramic-soap-dispenser": ["photo-1714399417136-d328f3ea14c7", "photo-1685084844860-5d94e6c82939"],
+  "pebble-bath-mat": ["photo-1600566752355-35792bedcfea", "photo-1507652313519-d4e9174996ca"],
+  "desktop-world-globe": ["photo-1526778548025-fa2f459cd5c1", "photo-1451187580459-43490279c0fa"],
+  "kids-microscope-kit": ["photo-1576086213369-97a306d36557", "photo-1532187863486-abf9dbad1b69"],
+  "dog-bed": ["photo-1583511655852-d21ac8a622af", "photo-1601758228041-f3b2795255f1"],
+  "ceramic-pet-bowls": ["photo-1589924691995-400dc9ecc119", "photo-1548199973-03cce0cfb87f"],
+  "vanity-makeup-organizer": ["photo-1522335785007-ded4e3e2f2d3", "photo-1596462502278-27bfdc403348"],
+  "shea-body-butter-jar": ["photo-1608248543803-ba4f8c70ae0b", "photo-1556228720-195a672e8a03"],
+  "yoga-mat": ["photo-1592432670736-3299669ea351", "photo-1544367567-0f2fcb009e0b"],
+  "hiking-daypack": ["photo-1509762774605-f07235a08f1f", "photo-1592388748465-8c4dca8dd703"],
+  "standing-desk-lamp": ["photo-1507473887602-a4ea41166582", "photo-1513506003901-1e6a229e2d15"],
+  "walnut-desk-organizer": ["photo-1484480974693-6ca0a78fb36b", "photo-1586281380349-632531db7ed4"],
+  "leather-wallet": ["photo-1627123424574-724758594e93", "photo-1582552938357-32b906df40cb"],
+  "canvas-tote-bag": ["photo-1544816155-12df9643f363", "photo-1590874103328-eac38a941956"],
+  "silicone-feeding-set": ["photo-1555252337-59f4fe5e5c77", "photo-1515488042361-ee00e5178171"],
+  "muslin-swaddle-set": ["photo-1522771739844-6a9f6d5f14af", "photo-1519689680058-324335c77eba"],
+  "landscape-jigsaw-puzzle": ["photo-1606092195730-5d7b9af1efc5", "photo-1587654780291-39c9404d746b"],
+  "wooden-chess-set": ["photo-1529699211952-734e80c4d42b", "photo-1695480542225-bc22cac128d0"],
+  "glass-infuser-bottle": ["photo-1602143407151-7111542de6e8", "photo-1548839140-29a749e1cf4d"],
+  "linen-sleep-mask": ["photo-1540555700478-4be289fbecef", "photo-1515377905543-f15e52645c35"],
 };
 
 const CATEGORY_IMAGES = {
-  electronics: "photo-1505740100551-4242580be354",
-  "home-kitchen": "photo-1556911221-bff31c812bea",
+  electronics: "photo-1498049794561-7780e7231661",
+  "home-kitchen": "photo-1556909172-54557c7e4fb7",
   bathroom: "photo-1620626011764-996317b8d101",
-  "educational-toys": "photo-1566576912321-d58ddd7a6088",
-  "pet-supplies": "photo-1548199973-03cce0cfb87f",
+  "educational-toys": "photo-1503454535920-2a2bab2645a2",
+  "pet-supplies": "photo-1450778869180-41d0601e046e",
   beauty: "photo-1612817288484-6f916006177a",
-  "sports-outdoors": "photo-1518611012118-696072aa579a",
-  "office-supplies": "photo-1486312338219-ce68d2c6f44d",
+  "sports-outdoors": "photo-1464822759023-fed622ff2c3b",
+  "office-supplies": "photo-1497366216548-37526070297c",
   "fashion-accessories": "photo-1523275335684-37898b6baf30",
-  "baby-products": "photo-1515488042361-ee00e5178171",
-  "toys-games": "photo-1558068710-1c8e0857584f",
+  "baby-products": "photo-1566004100631-35d015d6a491",
+  "toys-games": "photo-1566576912321-d58ddd7a6088",
   "health-wellness": "photo-1506126613408-eca07ce68773",
 };
 
@@ -293,18 +293,20 @@ function buildTargets() {
   const products = parseProducts();
   const targets = [];
 
-  targets.push({ file: "hero/hero-1.jpg", width: 2000, photoId: POOLS.hero[0] });
-  targets.push({ file: "banners/about.jpg", width: 1600, photoId: "photo-1607082348824-0a6f2a591e89" });
-  targets.push({ file: "banners/featured.jpg", width: 1600, photoId: "photo-1616486327342-c4ada60c33e5" });
+  targets.push({ file: "hero/hero-1.jpg", width: 2400, photoId: "photo-1556912172-45b7abe8b7e1" });
+  targets.push({ file: "banners/about.jpg", width: 1600, photoId: "photo-1600585154526-990dced4db0d" });
+  targets.push({ file: "banners/featured.jpg", width: 1600, photoId: "photo-1556909114-f6e7ad7d3137" });
+  targets.push({ file: "banners/editorial.jpg", width: 1800, photoId: "photo-1556911221-bff31c812bea" });
+  targets.push({ file: "banners/promo-1.jpg", width: 1800, photoId: "photo-1551632811-561732d1e306" });
 
   for (const [slug, photoId] of Object.entries(CATEGORY_IMAGES)) {
     targets.push({ file: `categories/${slug}.jpg`, width: 800, photoId });
   }
 
   for (const product of products) {
-    const primaryId = PRODUCT_PRIMARY[product.slug];
-    const pool = CATEGORY_SLUG_POOL[product.categorySlug] || POOLS.lifestyle;
-    const secondaryId = pool.find((id) => id !== primaryId) || pool[1] || pool[0];
+    const pair = PRODUCT_IMAGES[product.slug] || [];
+    const primaryId = pair[0];
+    const secondaryId = pair[1] || pair[0];
 
     targets.push({
       file: `products/${product.slug}-1.jpg`,
@@ -334,7 +336,7 @@ function buildTargets() {
 
 async function download(url) {
   const res = await fetch(url, {
-    headers: { "User-Agent": "AAMPartnersLLC/1.0 (image-setup)" },
+    headers: { "User-Agent": "AMGStoreLLC/1.0 (image-setup)" },
     redirect: "follow",
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);

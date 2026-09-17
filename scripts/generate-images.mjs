@@ -5,52 +5,33 @@ import { fileURLToPath } from "url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const colors = {
-  primary: "#7C3AED",
-  accent: "#F59E0B",
-  light: "#FAFAFA",
-  gray: "#E5E7EB",
+  primary: "#1F3D34",
+  accent: "#C45C26",
+  light: "#F6F3EE",
+  gray: "#DDD6CC",
   white: "#FFFFFF",
 };
 
 function createSvg(width, height, bg, label, sublabel = "", textColor = colors.primary) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">
   <rect width="100%" height="100%" fill="${bg}"/>
-  <rect x="20" y="20" width="${width - 40}" height="${height - 40}" fill="none" stroke="${textColor}" stroke-width="1" opacity="0.15" rx="12"/>
-  <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" fill="${textColor}" font-family="system-ui, sans-serif" font-size="${Math.min(width, height) * 0.06}" font-weight="600">${label}</text>
-  ${sublabel ? `<text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" fill="${textColor}" font-family="system-ui, sans-serif" font-size="${Math.min(width, height) * 0.035}" opacity="0.6">${sublabel}</text>` : ""}
-</svg>`;
-}
-
-function createLogo() {
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="44" viewBox="0 0 220 44" fill="none">
-  <defs>
-    <linearGradient id="logo-mark-bg" x1="2" y1="2" x2="38" y2="42" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8B5CF6"/>
-      <stop offset="1" stop-color="#6D28D9"/>
-    </linearGradient>
-  </defs>
-  <rect x="0" y="2" width="40" height="40" rx="10" fill="url(#logo-mark-bg)"/>
-  <rect x="6" y="30" width="28" height="3.5" rx="1.75" fill="${colors.accent}"/>
-  <text x="20" y="21" text-anchor="middle" dominant-baseline="middle" fill="${colors.white}" font-family="system-ui, sans-serif" font-size="14" font-weight="800" letter-spacing="-0.7">AAM</text>
-  <text x="50" y="19" fill="#6D28D9" font-family="system-ui, sans-serif" font-size="17" font-weight="800" letter-spacing="-0.4">AAM Partners</text>
-  <text x="50" y="34" fill="${colors.accent}" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="2.2">LLC</text>
+  <rect x="20" y="20" width="${width - 40}" height="${height - 40}" fill="none" stroke="${textColor}" stroke-width="1" opacity="0.2"/>
+  <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" fill="${textColor}" font-family="Georgia, serif" font-size="${Math.min(width, height) * 0.055}" font-weight="500">${label}</text>
+  ${sublabel ? `<text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" fill="${textColor}" font-family="system-ui, sans-serif" font-size="${Math.min(width, height) * 0.03}" opacity="0.6">${sublabel}</text>` : ""}
 </svg>`;
 }
 
 function createPaymentIcon(name, color) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="48" height="32" viewBox="0 0 48 32">
-  <rect width="48" height="32" rx="4" fill="${colors.light}" stroke="${colors.gray}" stroke-width="1"/>
+  <rect width="48" height="32" fill="${colors.light}" stroke="${colors.gray}" stroke-width="1"/>
   <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="${color}" font-family="system-ui, sans-serif" font-size="8" font-weight="700">${name}</text>
   </svg>`;
 }
 
 const root = path.join(__dirname, "..", "public");
 
-fs.mkdirSync(path.join(root, "logo"), { recursive: true });
-fs.writeFileSync(path.join(root, "logo", "logo.svg"), createLogo());
-
 const heroItems = [
-  { name: "hero-1.svg", label: "Everything Your Home Needs", sub: "All in One Place", bg: "#F3E8FF" },
+  { name: "hero-1.svg", label: "A Calmer Way to Shop", sub: "AMG STORE LLC", bg: colors.light },
 ];
 fs.mkdirSync(path.join(root, "hero"), { recursive: true });
 heroItems.forEach((item) => {
@@ -58,9 +39,10 @@ heroItems.forEach((item) => {
 });
 
 const bannerItems = [
-  { name: "promo-1.svg", label: "Upgrade Your Living", sub: "Shop Deals", bg: colors.primary, textColor: colors.white },
-  { name: "about.svg", label: "Shopping Made Easy", sub: "AAM Partners LLC", bg: "#F3E8FF" },
-  { name: "featured.svg", label: "Featured Products", sub: "Marketplace Favorites", bg: colors.primary, textColor: colors.white },
+  { name: "promo-1.svg", label: "Packed for the Weekend", sub: "Sports & Outdoors", bg: colors.primary, textColor: colors.white },
+  { name: "about.svg", label: "A Catalog, Not a Warehouse", sub: "AMG STORE LLC", bg: colors.light },
+  { name: "featured.svg", label: "This Week", sub: "Marked-down pieces", bg: colors.primary, textColor: colors.white },
+  { name: "editorial.svg", label: "The Kitchen Edit", sub: "Home & Kitchen", bg: colors.light },
 ];
 fs.mkdirSync(path.join(root, "banners"), { recursive: true });
 bannerItems.forEach((item) => {
@@ -106,15 +88,14 @@ payments.forEach((p) => fs.writeFileSync(path.join(root, "payments", p.name), cr
 
 const productsFile = fs.readFileSync(path.join(__dirname, "..", "data", "products.ts"), "utf8");
 const slugMatches = [...productsFile.matchAll(/slug: "([^"]+)"/g)].map((m) => m[1]);
-const productColors = ["#F3E8FF", "#FEF3C7", "#FCE7F3", "#E0E7FF", "#D1FAE5", "#FEE2E2"];
 
 fs.mkdirSync(path.join(root, "products"), { recursive: true });
-slugMatches.forEach((slug, i) => {
+slugMatches.forEach((slug) => {
   const label = slug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
   for (let j = 1; j <= 2; j++) {
     fs.writeFileSync(
       path.join(root, "products", `${slug}-${j}.svg`),
-      createSvg(600, 750, productColors[i % productColors.length], label, `View ${j}`)
+      createSvg(600, 750, colors.light, label, `View ${j}`)
     );
   }
 });

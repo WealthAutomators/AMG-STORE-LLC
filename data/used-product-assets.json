@@ -1,0 +1,270 @@
+{
+  "store": "AMG STORE LLC",
+  "designFamily": "contemporary-retail-modern-catalog",
+  "generatedAt": "2026-09-16T17:00:00-05:00",
+  "libraryRoot": "~/Documents/Ecommerce-Product-Library",
+  "copiedInto": "public/products/",
+  "notes": "Library used as primary only when the asset passed semantic match AND visual QA (file exists, JPEG valid, photo actually shows the product, AMG contemporary/commercial fit). Unrelated, rustic-food, branded-luxury, or metadata-mismatched library photos were not forced. Randomization applied only inside the compatible yoga-mat pair.",
+  "products": [
+    {
+      "productId": "p1",
+      "productName": "Compact Instant Film Camera",
+      "category": "Electronics",
+      "action": "retained",
+      "reason": "Library camera asset_050 is a Kodak Instamatic cartridge camera, not an instant-print camera. Current Polaroid photos match the product.",
+      "assets": [],
+      "imageFiles": ["instant-film-camera-1.jpg", "instant-film-camera-2.jpg"]
+    },
+    {
+      "productId": "p2",
+      "productName": "65% Mechanical Keyboard",
+      "category": "Electronics",
+      "action": "retained",
+      "reason": "Library keyboard assets are a worn key close-up and a chiclet keyboard with mouse — not a 65% mechanical keyboard.",
+      "assets": [],
+      "imageFiles": ["usb-c-docking-station-1.jpg", "usb-c-docking-station-2.jpg"]
+    },
+    {
+      "productId": "p3",
+      "productName": "Indoor Extension Cord",
+      "category": "Electronics",
+      "action": "retained",
+      "reason": "No extension-cord asset in the library. USB cable is a different product.",
+      "assets": [],
+      "imageFiles": ["walnut-tablet-stand-1.jpg", "walnut-tablet-stand-2.jpg"]
+    },
+    {
+      "productId": "p4",
+      "productName": "Pour-Over Coffee Set",
+      "category": "Home & Kitchen",
+      "action": "replaced-primary",
+      "reason": "asset_086 is a pour-over dripper and carafe. Current studio kit kept as gallery image 2.",
+      "assets": [
+        { "assetId": "asset_086", "filename": "pour-over-coffee-set-001.jpg", "slot": 1, "source": "library" }
+      ],
+      "imageFiles": ["electric-kettle-1.jpg", "electric-kettle-2.jpg"]
+    },
+    {
+      "productId": "p5",
+      "productName": "5.5-Qt Enameled Dutch Oven",
+      "category": "Home & Kitchen",
+      "action": "retained",
+      "reason": "No dutch-oven asset. Library skillet is a rustic food shot of a different cookware type.",
+      "assets": [],
+      "imageFiles": ["cast-iron-skillet-1.jpg", "cast-iron-skillet-2.jpg"]
+    },
+    {
+      "productId": "p6",
+      "productName": "Wooden Cutting Board",
+      "category": "Home & Kitchen",
+      "action": "replaced-primary",
+      "reason": "asset_142 is a clean wooden cutting board. asset_143 failed visual QA (soiled used board). Current paddle board kept as gallery image 2.",
+      "assets": [
+        { "assetId": "asset_142", "filename": "wooden-cutting-board-001.jpg", "slot": 1, "source": "library" }
+      ],
+      "imageFiles": ["acacia-cutting-board-1.jpg", "acacia-cutting-board-2.jpg"]
+    },
+    {
+      "productId": "p7",
+      "productName": "Refillable Pump Soap Dispenser",
+      "category": "Bathroom",
+      "action": "retained",
+      "reason": "No pump-dispenser asset. Soap-bar set is a different product.",
+      "assets": [],
+      "imageFiles": ["ceramic-soap-dispenser-1.jpg", "ceramic-soap-dispenser-2.jpg"]
+    },
+    {
+      "productId": "p8",
+      "productName": "Cotton Bath Towel Set",
+      "category": "Bathroom",
+      "action": "replaced",
+      "reason": "asset_078 is the only bath-towel asset; used for both gallery slots. Current pastel/starfish photos were less AMG-contemporary.",
+      "assets": [
+        { "assetId": "asset_078", "filename": "bath-towel-set-001.jpg", "slot": 1, "source": "library" },
+        { "assetId": "asset_078", "filename": "bath-towel-set-001.jpg", "slot": 2, "source": "library" }
+      ],
+      "duplicateWithinProduct": true,
+      "imageFiles": ["pebble-bath-mat-1.jpg", "pebble-bath-mat-2.jpg"]
+    },
+    {
+      "productId": "p9",
+      "productName": "Wooden Push-Pin World Map",
+      "category": "Educational Toys",
+      "action": "retained",
+      "reason": "No map or globe asset. Art print is not a world map.",
+      "assets": [],
+      "imageFiles": ["desktop-world-globe-1.jpg", "desktop-world-globe-2.jpg"]
+    },
+    {
+      "productId": "p10",
+      "productName": "Kids Learning Tablet",
+      "category": "Educational Toys",
+      "action": "retained",
+      "reason": "No kids-tablet asset. E-reader is a different product.",
+      "assets": [],
+      "imageFiles": ["kids-microscope-kit-1.jpg", "kids-microscope-kit-2.jpg"]
+    },
+    {
+      "productId": "p11",
+      "productName": "Airtight Pet Food Canisters",
+      "category": "Pet Supplies",
+      "action": "retained",
+      "reason": "No pet-supply assets. Glass storage jars show drinking glasses/dessert, not pet food canisters.",
+      "assets": [],
+      "imageFiles": ["dog-bed-1.jpg", "dog-bed-2.jpg"]
+    },
+    {
+      "productId": "p12",
+      "productName": "Square Pet Food Bowl",
+      "category": "Pet Supplies",
+      "action": "retained",
+      "reason": "No pet-bowl asset. Decorative/serving bowls are tableware.",
+      "assets": [],
+      "imageFiles": ["ceramic-pet-bowls-1.jpg", "ceramic-pet-bowls-2.jpg"]
+    },
+    {
+      "productId": "p13",
+      "productName": "Everyday Makeup Set",
+      "category": "Beauty",
+      "action": "retained",
+      "reason": "No makeup asset. Perfume bottle is branded Miss Dior and is not a makeup set.",
+      "assets": [],
+      "imageFiles": ["vanity-makeup-organizer-1.jpg", "vanity-makeup-organizer-2.jpg"]
+    },
+    {
+      "productId": "p14",
+      "productName": "Restorative Hair Mask",
+      "category": "Beauty",
+      "action": "retained",
+      "reason": "No hair-mask asset. Essential oils and perfume are different products.",
+      "assets": [],
+      "imageFiles": ["shea-body-butter-jar-1.jpg", "shea-body-butter-jar-2.jpg"]
+    },
+    {
+      "productId": "p15",
+      "productName": "Non-Slip Yoga Mat",
+      "category": "Sports & Outdoors",
+      "action": "replaced",
+      "reason": "asset_076 and asset_077 are clean studio yoga-mat photos. Order randomized with seed 20260916 among the compatible pair.",
+      "assets": [
+        { "assetId": "asset_077", "filename": "yoga-mat-002.jpg", "slot": 1, "source": "library" },
+        { "assetId": "asset_076", "filename": "yoga-mat-001.jpg", "slot": 2, "source": "library" }
+      ],
+      "imageFiles": ["yoga-mat-1.jpg", "yoga-mat-2.jpg"]
+    },
+    {
+      "productId": "p16",
+      "productName": "20L Hiking Daypack",
+      "category": "Sports & Outdoors",
+      "action": "retained",
+      "reason": "Current photos are hiking packs. Library 'minimalist daypack' is a leather drawstring bag with a guitar; canvas daypack is heavily rustic; travel backpacks are fashion lifestyle, not a 20L hiking pack.",
+      "assets": [],
+      "imageFiles": ["hiking-daypack-1.jpg", "hiking-daypack-2.jpg"]
+    },
+    {
+      "productId": "p17",
+      "productName": "LED Desk Lamp",
+      "category": "Office Supplies",
+      "action": "replaced-primary",
+      "reason": "asset_045 is a gooseneck desk lamp. Ceramic table lamps are antique/art-nouveau and not AMG contemporary. Current sculptural lamp kept as gallery image 2.",
+      "assets": [
+        { "assetId": "asset_045", "filename": "clip-desk-light-001.jpg", "slot": 1, "source": "library" }
+      ],
+      "imageFiles": ["standing-desk-lamp-1.jpg", "standing-desk-lamp-2.jpg"]
+    },
+    {
+      "productId": "p18",
+      "productName": "A5 Grid Notebook",
+      "category": "Office Supplies",
+      "action": "retained",
+      "reason": "Current photo shows a grid notebook. Library notebooks are vintage travel flat-lays / lined pages, not an A5 grid product shot.",
+      "assets": [],
+      "imageFiles": ["walnut-desk-organizer-1.jpg", "walnut-desk-organizer-2.jpg"]
+    },
+    {
+      "productId": "p19",
+      "productName": "Slim Leather Wallet",
+      "category": "Fashion Accessories",
+      "action": "replaced-primary",
+      "reason": "asset_010 is a studio leather bifold interior. asset_011 failed visual QA (amateur side crop). Current exterior bifold kept as gallery image 2.",
+      "assets": [
+        { "assetId": "asset_010", "filename": "leather-wallet-001.jpg", "slot": 1, "source": "library" }
+      ],
+      "imageFiles": ["leather-wallet-1.jpg", "leather-wallet-2.jpg"]
+    },
+    {
+      "productId": "p20",
+      "productName": "Structured Market Tote",
+      "category": "Fashion Accessories",
+      "action": "retained",
+      "reason": "No tote asset. Weekender, beach bag, messenger, and holdall are different bag types.",
+      "assets": [],
+      "imageFiles": ["canvas-tote-bag-1.jpg", "canvas-tote-bag-2.jpg"]
+    },
+    {
+      "productId": "p21",
+      "productName": "Cable-Knit Baby Blanket",
+      "category": "Baby Products",
+      "action": "retained",
+      "reason": "No baby-blanket asset. Knit throw is an adult sofa throw in rustic light.",
+      "assets": [],
+      "imageFiles": ["silicone-feeding-set-1.jpg", "silicone-feeding-set-2.jpg"]
+    },
+    {
+      "productId": "p22",
+      "productName": "Sherpa Plush Throw",
+      "category": "Baby Products",
+      "action": "retained",
+      "reason": "No sherpa/baby-throw asset. Bedding set is a made-up adult bed.",
+      "assets": [],
+      "imageFiles": ["muslin-swaddle-set-1.jpg", "muslin-swaddle-set-2.jpg"]
+    },
+    {
+      "productId": "p23",
+      "productName": "Building Brick Bucket",
+      "category": "Toys & Games",
+      "action": "retained",
+      "reason": "No building-brick asset. Playing cards and chess are different toys.",
+      "assets": [],
+      "imageFiles": ["landscape-jigsaw-puzzle-1.jpg", "landscape-jigsaw-puzzle-2.jpg"]
+    },
+    {
+      "productId": "p24",
+      "productName": "Staunton Wooden Chess Set",
+      "category": "Toys & Games",
+      "action": "retained",
+      "reason": "Current photos are a wooden Staunton set on a board. Library chess is cream/red pieces without a board — would break name/image consistency.",
+      "assets": [],
+      "imageFiles": ["wooden-chess-set-1.jpg", "wooden-chess-set-2.jpg"]
+    },
+    {
+      "productId": "p25",
+      "productName": "Matte Insulated Bottle",
+      "category": "Health & Wellness",
+      "action": "retained",
+      "reason": "Current matte bottle matches the listing. Library sports bottle is red aluminium with a carabiner; outdoor bottle is a mountain thermos lifestyle shot.",
+      "assets": [],
+      "imageFiles": ["glass-infuser-bottle-1.jpg", "glass-infuser-bottle-2.jpg"]
+    },
+    {
+      "productId": "p26",
+      "productName": "Spa Body Lotion",
+      "category": "Health & Wellness",
+      "action": "retained",
+      "reason": "No lotion asset. Soap bars, reed diffuser, and essential oils are different products.",
+      "assets": [],
+      "imageFiles": ["linen-sleep-mask-1.jpg", "linen-sleep-mask-2.jpg"]
+    }
+  ],
+  "summary": {
+    "productsAudited": 26,
+    "libraryAssetsCopied": 8,
+    "uniqueLibraryAssetsUsed": 7,
+    "productsWithLibraryPrimary": 6,
+    "productsFullyReplacedFromLibrary": 2,
+    "productsRetained": 20,
+    "duplicateAssetWithinStore": 1,
+    "duplicateNote": "asset_078 is used for both gallery slots of p8 because it is the only compatible bath-towel asset.",
+    "productsWithNoSuitableLibraryMatch": 20
+  }
+}
