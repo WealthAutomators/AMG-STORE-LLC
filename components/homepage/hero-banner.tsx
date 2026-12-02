@@ -41,7 +41,7 @@ export function HeroBanner() {
           transition={{ duration: 0.55, ease: "easeOut" }}
         >
           <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-white/80">
-            AMG STORE LLC · Cedar Falls
+            AMG STORE LLC
           </p>
           <h1 className="mt-4 font-serif text-4xl font-medium leading-[1.08] tracking-tight sm:text-5xl md:text-6xl">
             {slide.headline}

@@ -26,8 +26,7 @@ export default function AboutPage() {
           </div>
           <PageSection title="How we operate">
             <p>
-              {company.name} is an online catalog based at {company.address.street}, {company.address.city},{" "}
-              {company.address.state} {company.address.zip}. We sell kitchen tools, workspace pieces, outdoor gear,
+              {company.name} is an online catalog. We sell kitchen tools, workspace pieces, outdoor gear,
               and household essentials through this website.
             </p>
             <p className="mt-4">

@@ -25,9 +25,6 @@ export function Navbar() {
       <div className="border-b border-border bg-primary text-primary-foreground">
         <Container className="flex flex-wrap items-center justify-between gap-x-6 gap-y-1 py-2 text-[11px] uppercase tracking-[0.16em]">
           <p>Free standard shipping on orders over $75</p>
-          <p className="hidden sm:block">
-            {company.address.city}, {company.address.state}
-          </p>
           <a href={`mailto:${company.email}`} className="hidden md:inline hover:underline">
             {company.email}
           </a>

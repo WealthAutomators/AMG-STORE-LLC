@@ -125,7 +125,7 @@ export const secondaryEditorial = {
 export const aboutSection = {
   title: "A catalog, not a warehouse.",
   description:
-    "AMG STORE LLC is based in Cedar Falls, Iowa. We keep the assortment tight on purpose: kitchen tools, workspace pieces, outdoor gear, and family essentials that hold up to real use. Browse, compare, and check out without a maze of upsells.",
+    "At AMG STORE LLC, we keep the assortment tight on purpose: kitchen tools, workspace pieces, outdoor gear, and family essentials that hold up to real use. Browse, compare, and check out without a maze of upsells.",
   checklist: [
     "Curated mix across 12 departments",
     "Clear pricing, including seasonal markdowns",
