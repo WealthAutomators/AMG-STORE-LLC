@@ -6,7 +6,7 @@ export const testimonials: Testimonial[] = [
     name: "Marcus T.",
     rating: 5,
     text: "The 65% Mechanical Keyboard feels well made and looks even better in person. Double-shot PBT keycaps, USB-C detachable cable — every detail works the way it should.",
-    location: "Cedar Falls, IA",
+    location: "Austin, TX",
   },
   {
     id: "2",
@@ -62,7 +62,7 @@ export const testimonials: Testimonial[] = [
     name: "James H.",
     rating: 5,
     text: "The Slim Leather Wallet feels well made and looks even better in person. Interior coin pocket, slim everyday profile — every detail works the way it should.",
-    location: "Cedar Falls, IA",
+    location: "Denver, CO",
   },
   {
     id: "10",
