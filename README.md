@@ -33,7 +33,6 @@ npm run start   # Start production server
 ## Company
 
 - **Name:** AMG STORE LLC
-- **Address:** 517 Jessica Ln, Cedar Falls, IA 50613
 - **Email:** amgstorellc@gmail.com
 
 ## Brand Colors
